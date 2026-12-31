@@ -2,9 +2,9 @@
 
 <img src="assets/banner.svg" alt="Lucas Sanchez Corsi — Desenvolvedor Full Stack Júnior" width="100%" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-lucas--sanchez--corsi-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-sanchez-corsi/)
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-online-0A66C2?style=flat&logo=vercel&logoColor=white)](https://portifolio-amber-eight-38.vercel.app)
-[![E-mail](https://img.shields.io/badge/E--mail-lucassanchezcorsi-0A66C2?style=flat&logo=gmail&logoColor=white)](mailto:lucassanchezcorsi@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-lucas--sanchez--corsi-blue-lightgrey?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-sanchez-corsi/)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-online-blue-lightgrey?style=flat&logo=vercel&logoColor=white)](https://portifolio-amber-eight-38.vercel.app)
+[![E-mail](https://img.shields.io/badge/E--mail-lucassanchezcorsi-blue-lightgrey?style=flat&logo=gmail&logoColor=white)](mailto:lucassanchezcorsi@gmail.com)
 
 **Desenvolvedor Full Stack** em transição, com **2 anos de TI na prática** — hoje suportando sistemas, redes e usuários na Prefeitura de Jaguariúna enquanto curso Ciência da Computação. Construo projetos que resolvem problemas reais com disciplina de produção: decisões documentadas, testes, CI e limitações honestas no README.
 
