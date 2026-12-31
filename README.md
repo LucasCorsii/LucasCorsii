@@ -29,7 +29,9 @@ Cada projeto tem decisões técnicas documentadas no README, testes e CI — os 
 - **Qualidade como barreira, não decoração** — build, lint e CI em todos os projetos; mais de 1.000 testes somados, incluindo QA adversarial.
 - **Ferramentas que eu mesmo uso** — os badges de saúde acima são gerados pelo meu CLI, rodando no meu próprio portfólio.
 
-**Stack:** TypeScript · React · Next.js · Node.js · Go · NestJS · Prisma · PostgreSQL · Redis · Docker · GitHub Actions · Vitest
+## Stack
+
+<img src="assets/stack.svg" alt="Stack: frontend com React, Next.js, TypeScript, JavaScript, HTML, CSS e Tailwind. Backend e dados com Python, Java, APIs REST, JSON, SQL e SQLite. Infraestrutura e ferramentas com Linux, Windows, redes, VPN, Git, GitHub e Vercel." width="100%">
 
 ## Experiência
 
